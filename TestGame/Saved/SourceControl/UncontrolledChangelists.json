@@ -1,0 +1,32 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/UE_5/TestGame/Content/Maps/L_Test.umap",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_TestGameMode.uasset",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_PlayerCharacter.uasset",
+				"C:/UE_5/TestGame/Content/Characters/Input/Actions/IA_Look.uasset",
+				"C:/UE_5/TestGame/Content/Characters/Input/Actions/IA_Move.uasset",
+				"C:/UE_5/TestGame/Content/Characters/Input/IMC_Player.uasset",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_TestPawn.uasset",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_TestPlayerController.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_TJump.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_TLook.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_TMove.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_TSprint.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IMC_TCharacter.uasset",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_SpawnActor.uasset",
+				"C:/UE_5/TestGame/Content/Blueprints/BP_MovingActor2.uasset",
+				"C:/UE_5/TestGame/Content/BP_TestPlayerController.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_Move.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_Jump.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_Sprint.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IA_Look.uasset",
+				"C:/UE_5/TestGame/Content/Inputs/IMC_Character.uasset"
+			]
+		}
+	]
+}

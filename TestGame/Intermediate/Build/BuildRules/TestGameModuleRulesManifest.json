@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\UE_5\\TestGame\\Source\\TestGame\\TestGame.Build.cs",
+		"C:\\UE_5\\TestGame\\Source\\TestGame.Target.cs",
+		"C:\\UE_5\\TestGame\\Source\\TestGameEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

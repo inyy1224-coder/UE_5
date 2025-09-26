@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\ue_5\\testgame\\source\\testgame\\private\\movingactor2.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\ue_5\\testgame\\intermediate\\build\\win64\\x64\\testgameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\ue_5\\testgame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\testgame\\definitions.testgame.h",
+            "c:\\ue_5\\testgame\\source\\testgame\\public\\movingactor2.h",
+            "c:\\ue_5\\testgame\\intermediate\\build\\win64\\unrealeditor\\inc\\testgame\\uht\\movingactor2.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
